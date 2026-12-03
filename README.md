@@ -15,6 +15,7 @@
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=IsraelRodev&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=IsraelRodev&layout=compact&theme=tokyonight" alt="Lenguajes más usados" />
+  <img src="https://streak-stats.demolab.com?user=IsraelRodev&theme=tokyonight" alt="Racha de GitHub" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IsraelRodev&theme=tokyo-night" alt="Gráfica de actividad" />
 </div>
